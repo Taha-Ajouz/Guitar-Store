@@ -50,7 +50,7 @@ input:focus, textarea:focus { border-color: #f5c518; }
 footer { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 40px 20px; border-top: 1px solid #2c2925; color: #c9c2b6; }
 footer img { width: 110px; border-radius: 10px; }
 
-@media (max-width: 700px) {
+@media (max-width: 700px), (pointer: coarse) and (min-width: 600px) and (max-aspect-ratio: 3/5) {
   .menu-btn { display: block; }
   nav { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0; background: #0e0d0c; border-bottom: 1px solid #2c2925; text-align: center; }
   nav.open { display: flex; }
@@ -62,3 +62,20 @@ footer img { width: 110px; border-radius: 10px; }
 }
 @keyframes rise { from { opacity: 0; transform: translateY(18px); } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } html { scroll-behavior: auto; } }
+
+/* phones, including ones that report a wide screen */
+@media (max-width: 700px), (pointer: coarse) and (min-width: 600px) and (max-aspect-ratio: 3/5) {
+  /* photo as a sharp banner with the text under it */
+  .hero { min-height: 0; justify-content: flex-start; gap: 14px; padding: 0 16px 36px; background: none; }
+  .hero::before { content: ''; align-self: stretch; margin: 0 -16px 6px; aspect-ratio: 4 / 3; background: linear-gradient(transparent 60%, #0e0d0c), url('Guii.jpeg') 30% center / cover; }
+  h1 { font-size: 2.7rem; }
+  .section { padding: 40px 16px; }
+  h2 { font-size: 1.8rem; }
+  /* compact rows: picture beside the text */
+  .card { display: grid; grid-template-columns: 104px 1fr; gap: 6px 14px; padding: 14px; text-align: left; justify-items: start; }
+  .card img { grid-row: 1 / span 3; aspect-ratio: 1; padding: 6px; align-self: center; }
+  .card h3 { font-size: 1.2rem; }
+  .card p { font-size: 0.92rem; }
+  .cards { grid-template-columns: 1fr; gap: 12px; }
+}
+@media (pointer: coarse) and (min-width: 600px) and (max-aspect-ratio: 3/5) { html { zoom: 2.2; } }
