@@ -3,154 +3,109 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Music Store</title>
-    <link rel="stylesheet" href="style.css" />
+    <title>Louandy's | Guitar Shop in Colne</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poiret+One&family=Inter&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css?v=2" />
   </head>
-  <body id="scroll">
-    <header class="project">
-      <div class="project__main">
-        <p class="project__address">
-          07879 654 495
-          <span class="project__address--name"
-            >Enquiries@louandyscolne.co.uk</span
-          >
-        </p>
-
-        <div class="project__contfirst">
-          <img
-            src="electric-guitar-it-is-white-icon-vector.jpg"
-            alt=""
-            class="project__imagetit"
-          />
-          <p class="project__main--title">LOUANDY'S</p>
-        </div>
-
-        <div class="project__boxyell">
-          <p class="project__yell">Find us on Yell:</p>
-          <img src="yell1.jpg" alt="" class="project__imageyell" />
-        </div>
-      </div>
-
-      <nav class="header">
-        <ul class="header__list">
-          <li><a href="http://" class="nav-link home-btn">Home</a></li>
-          <li><a href="#" class="nav-link">Guitars & Instruments</a></li>
-          <li><a href="#" class="nav-link">Tokai Guitars</a></li>
-          <li><a href="#" class="nav-link">Secondhand Guitars</a></li>
-          <li><a href="#" class="nav-link">Guitar Repairs</a></li>
-          <li><a href="#" class="nav-link">Accessories</a></li>
-          <li><a href="#" class="nav-link">Guitar lesson</a></li>
-          <li><a href="#" class="nav-link">Contact</a></li>
-        </ul>
+  <body>
+    <header class="top" id="top">
+      <a class="logo" href="#top">LOUANDY'S</a>
+      <button class="menu-btn" aria-label="Menu" aria-expanded="false">&#9776;</button>
+      <nav>
+        <a href="#guitars">Guitars</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
       </nav>
     </header>
 
+    <section class="hero">
+      <p class="eyebrow">Colne, Lancashire</p>
+      <h1>Specialist <span>Guitar Shop</span></h1>
+      <p>New and used guitars, repairs, lessons and accessories. Visit the store or contact us for a free quote.</p>
+      <div class="actions">
+        <a class="btn" href="#guitars">Guitars &amp; Instruments</a>
+        <a class="btn ghost" href="tel:07879654495">07879 654 495</a>
+      </div>
+    </section>
+
     <main>
-      <section>
-        <!-- HERO -->
-        <div class="main__details">
-          <div class="main__details--back">
-            <p class="main__details--tittle">SPECIALIST GUITAR SHOP</p>
-            <p class="main__details--tittle2">IN COLNE, LANCASHIRE</p>
-            <p class="main__text">
-              Your search for guitar shop that offers a wonderful range of new
-              and used guitars ends with Louandy's. Visit our store today or
-              contact us for a free quote.
-            </p>
-            <button class="main__button">Guitars and Instruments</button>
-          </div>
-        </div>
-
-        <!-- DESCRIPTION -->
-        <div class="desc">
-          <p class="desc__tittle">Find the perfect guitar for you</p>
-          <p class="desc__text">
-            Whether you're looking for electric or acoustic guitars, Louandy's
-            stocks a variety from leading brands including Tokai and Gibson.
-            Need new strings, cables or spare parts? We are your ultimate
-            destination for all your instruments. With over 30 years of
-            experience, we provide excellent service and exceptional customer
-            care.
-          </p>
-        </div>
-
-        <!-- CARDS -->
-        <div class="info">
-          <div class="info__cards">
-            <div class="info__card1">
-              <img src="bass.jpg" alt="" class="info__imageb" />
-              <p class="info__title">Part Exchange</p>
-              <p class="info__text">
-                Lorem, ipsum dolor sit amet consectetur adipisicing elit. Autem
-                blanditiis eius assumenda asperiores molestias voluptate vero,
-                provident sint suscipit dolor quod, maiores ullam cupiditate
-                harum natus maxime est minima aliquid?Lorem ipsum dolor s
-              </p>
-              <button>Secondhand Guitars</button>
-            </div>
-
-            <div class="info__card2">
-              <img src="guitar.png" alt="" class="info__image1" />
-              <p class="info__title">Learn to Play the Guitar</p>
-              <p class="info__text">
-                Lorem, ipsum dolor sit amet consectetur adipisicing elit. Autem
-                blanditiis eius assumenda asperiores molestias voluptate vero,
-                provident sint suscipit dolor quod, maiores ullam cupiditate
-                harum natus maxime est minima aliquid?Lorem ipsum dolor s
-              </p>
-              <button>Guitar Lessons</button>
-            </div>
-
-            <div class="info__card3">
-              <img src="picks.jpg" alt="" class="info__image2" />
-              <p class="info__title3">Choose Us For</p>
-              <ul class="info__list">
-                <li>Tokai Guitars</li>
-                <li>Guitar Repairs</li>
-                <li>Accessories</li>
-                <li>Used Guitars</li>
-                <li>Guitar Lessons</li>
-              </ul>
-              <button class="card3but">Get a Free Quote</button>
-            </div>
-          </div>
-        </div>
-
-        <!-- SECOND DESCRIPTION -->
-        <div class="desc2">
-          <p class="desc__text2">
-            Louandy's is a guitar shop in Colne that offers new and used
-            guitars.<br />
-            Call us now on <span class="desc__info2--num">078789 654 495</span>
-          </p>
-        </div>
-
-        <!-- FEEDBACK FORM -->
-        <div class="feedback">
-          <p class="feedback__title">Write To Us</p>
-          <div class="feedback__container">
-            <input type="text" placeholder="Your Name" />
-            <input type="email" placeholder="Your Email" />
-            <input type="text" placeholder="Subject" />
-            <input type="text" placeholder="Message" />
-            <input type="submit" value="Send" />
-          </div>
-        </div>
+      <section class="section" id="about">
+        <h2>Find the perfect guitar for you</h2>
+        <p class="lead">Whether you're looking for electric or acoustic guitars, Louandy's stocks a variety from leading brands including Tokai and Gibson. Need new strings, cables or spare parts? With over 30 years of experience, we provide excellent service and customer care.</p>
       </section>
 
-      <!-- FOOTER -->
-      <div class="end">
-        <footer class="designer">
-          Designed by <b class="designer__name">Taha Ajouz</b><br />
-          <a href="#scroll" class="scroll">Scroll Up</a>
-        </footer>
-      </div>
+      <section class="section cards" id="guitars">
+        <article class="card">
+          <img src="bass.jpg" alt="Bass guitar illustration" />
+          <h3>Part Exchange</h3>
+          <p>Trade in your old instrument and put its value towards your next one.</p>
+          <a class="btn small" href="#contact">Secondhand Guitars</a>
+        </article>
+        <article class="card">
+          <img src="guitar.png" alt="Electric guitar illustration" />
+          <h3>Learn to Play</h3>
+          <p>Guitar lessons for beginners and for players who want to get better.</p>
+          <a class="btn small" href="#contact">Guitar Lessons</a>
+        </article>
+        <article class="card">
+          <img src="picks.jpg" alt="A selection of guitar picks" />
+          <h3>Accessories</h3>
+          <p>Strings, picks, cables and spare parts to keep you playing.</p>
+          <a class="btn small" href="#contact">Get a Free Quote</a>
+        </article>
+      </section>
+
+      <section class="section" id="services">
+        <h2>Why choose us</h2>
+        <ul class="chips">
+          <li>Tokai Guitars</li>
+          <li>Guitar Repairs</li>
+          <li>Accessories</li>
+          <li>Used Guitars</li>
+          <li>Guitar Lessons</li>
+        </ul>
+      </section>
+
+      <section class="section contact" id="contact">
+        <h2>Write to us</h2>
+        <p class="lead">
+          <a href="tel:07879654495">07879 654 495</a><br />
+          <a href="mailto:Enquiries@louandyscolne.co.uk">Enquiries@louandyscolne.co.uk</a>
+        </p>
+        <form id="form">
+          <input type="text" placeholder="Your name" aria-label="Your name" required />
+          <input type="email" placeholder="Your email" aria-label="Your email" required />
+          <input type="text" placeholder="Subject" aria-label="Subject" class="wide" />
+          <textarea rows="5" placeholder="Message" aria-label="Message" class="wide" required></textarea>
+          <button class="btn wide">Send</button>
+          <p class="sent wide" hidden>Thanks! This is a demo site, so nothing was sent.</p>
+        </form>
+      </section>
     </main>
+
+    <footer>
+      <img src="yell1.jpg" alt="Find us on Yell" />
+      <p>Designed by <b>Taha Ajouz</b></p>
+      <a href="#top">Back to top &uarr;</a>
+    </footer>
+
+    <script>
+      const btn = document.querySelector('.menu-btn');
+      const nav = document.querySelector('nav');
+      const toggle = open => {
+        nav.classList.toggle('open', open);
+        btn.setAttribute('aria-expanded', open);
+      };
+      btn.addEventListener('click', () => toggle(!nav.classList.contains('open')));
+      nav.addEventListener('click', () => toggle(false));
+      document.querySelector('#form').addEventListener('submit', e => {
+        e.preventDefault();
+        e.target.reset();
+        e.target.querySelector('.sent').hidden = false;
+      });
+    </script>
   </body>
 </html>
